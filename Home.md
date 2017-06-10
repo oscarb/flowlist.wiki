@@ -1,0 +1,9 @@
+# Resources
+
+## Parse documentation
+* [Cloud Code Guide](http://docs.parseplatform.org/cloudcode/guide/)
+* [JavaScript Developers Guide](http://docs.parseplatform.org/js/guide/)
+
+## Back4app
+
+* [FAQ](http://docs.back4app.com/docs/faq-parse-back4app/)
