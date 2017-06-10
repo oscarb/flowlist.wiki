@@ -3,6 +3,7 @@
 ## Parse documentation
 * [Cloud Code Guide](http://docs.parseplatform.org/cloudcode/guide/)
 * [JavaScript Developers Guide](http://docs.parseplatform.org/js/guide/)
+* [Parse Server Guide](http://docs.parseplatform.org/parse-server/guide/)
 
 ## Back4app
 
