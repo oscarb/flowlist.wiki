@@ -12,6 +12,8 @@
 To allow both production and development versions of the app to be installed at the same time at the same device
 
 * [How to change the Android app package name when assembling with Gradle?](https://stackoverflow.com/a/21006552)
+* [How to have debug, beta and prod builds installed at the same time](https://medium.com/yplan-eng/how-to-have-debug-beta-and-prod-builds-installed-at-the-same-time-696ec4c76211)
+* [How to install different app variants on one Android device](https://blog.grandcentrix.net/how-to-install-different-app-variants-on-one-android-device/)
 
 ### Export launcher icon in different sizes
 
