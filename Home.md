@@ -7,6 +7,18 @@
 
 ## Android 
 
+### "Hiding" API keys and connecting to server based on build type
+
+* [Hiding Secrets in Android Apps](https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/)
+* [How do you manage multiple environments while developing Android apps?](https://stackoverflow.com/questions/22995057/how-do-you-manage-multiple-environments-while-developing-android-apps)
+* [Managing and securing your app’s configuration ](https://www.guardsquare.com/en/blog/managing-and-securing-your-app%E2%80%99s-configuration) - see section on DexGuard protection
+[A Better Android Release Pipeline](https://medium.com/@rdsubhas/a-better-android-release-pipeline-7eca6d76f0da)
+* [A strategy to secure your API keys using Gradle](https://medium.com/@cassioso/a-strategy-to-secure-your-api-keys-using-gradle-b9c107272860) - see section on making properties accessible in manifest
+
+### Storing secrets
+
+* [Securely Storing Secrets in an Android Application](https://medium.com/@ericfu/securely-storing-secrets-in-an-android-application-501f030ae5a3)
+
 ### Use a different package name for debug version
 
 To allow both production and development versions of the app to be installed at the same time at the same device
