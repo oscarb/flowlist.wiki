@@ -15,9 +15,15 @@
 * [A Better Android Release Pipeline](https://medium.com/@rdsubhas/a-better-android-release-pipeline-7eca6d76f0da)
 * [A strategy to secure your API keys using Gradle](https://medium.com/@cassioso/a-strategy-to-secure-your-api-keys-using-gradle-b9c107272860) - see section on making properties accessible in manifest
 
-### Storing secrets
+### Storing secrets/passwords
 
 * [Securely Storing Secrets in an Android Application](https://medium.com/@ericfu/securely-storing-secrets-in-an-android-application-501f030ae5a3)
+* [Best option to store username and password in android app](https://stackoverflow.com/questions/9233035/best-option-to-store-username-and-password-in-android-app)
+* [How to Secure Android Shared Preferences?](https://stackoverflow.com/questions/30148729/how-to-secure-android-shared-preferences)
+* [Where is the best place to store a password in your Android app](http://www.androidauthority.com/where-is-the-best-place-to-store-a-password-in-your-android-app-597197/)
+* [How to store the Credentials securely in Android](http://www.darwinrecruitment.com/blog/how-to-store-the-credentials-securely-in-android-50169/)
+* [Securing SharedPreferences in Android – Ali Muzaffar – Medium](https://medium.com/@ali.muzaffar/securing-sharedpreferences-in-android-a21883a9cbf8)
+* [Android Keystore System](https://developer.android.com/training/articles/keystore.html#SecurityFeatures)
 
 ### Use a different package name for debug version
 
