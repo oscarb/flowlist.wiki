@@ -44,6 +44,18 @@ To allow both production and development versions of the app to be installed at 
 * [JavaScript Developers Guide](http://docs.parseplatform.org/js/guide/)
 * [Parse Server Guide](http://docs.parseplatform.org/parse-server/guide/)
 
+### Custom authentication
+
+* [Bring Your Own Login](http://blog.parse.com/announcements/bring-your-own-login/)
+* [How to link Google+ signed in users on Parse backend on Android?](https://stackoverflow.com/questions/28114422/how-to-link-google-signed-in-users-on-parse-backend-on-android)
+* [getSessionToken() on queried user object is always undefined](https://github.com/parse-community/parse-server/issues/3098#issuecomment-264645731)
+* [How to create a parse _User account from a Android Google token?](https://stackoverflow.com/questions/33492263/how-to-create-a-parse-user-account-from-a-android-google-token/33631230)
+
 ## Back4app
 
 * [FAQ](http://docs.back4app.com/docs/faq-parse-back4app/)
+
+## Account Kit
+
+* [Account Kit](https://developers.facebook.com/docs/accountkit)
+* [Using the Graph API](https://developers.facebook.com/docs/accountkit/graphapi#access-tokens)
