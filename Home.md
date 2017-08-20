@@ -50,6 +50,8 @@ To allow both production and development versions of the app to be installed at 
 * [How to link Google+ signed in users on Parse backend on Android?](https://stackoverflow.com/questions/28114422/how-to-link-google-signed-in-users-on-parse-backend-on-android)
 * [getSessionToken() on queried user object is always undefined](https://github.com/parse-community/parse-server/issues/3098#issuecomment-264645731)
 * [How to create a parse _User account from a Android Google token?](https://stackoverflow.com/questions/33492263/how-to-create-a-parse-user-account-from-a-android-google-token/33631230)
+* [Create/Save New User without signUp](https://stackoverflow.com/questions/28240493/parse-create-save-new-user-without-signup)
+* [Why does user.getSessionToken() return undefined](https://stackoverflow.com/questions/29489008/parse-why-does-user-getsessiontoken-return-undefined)
 
 ## Back4app
 
