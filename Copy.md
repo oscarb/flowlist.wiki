@@ -1,5 +1,9 @@
 # Slogans. PR and such.
 
+A read-it-sooner list populated by your friends.
+
+Easy sharing and "processing" of shared items.
+
 ## Share
 Whenever you stumble upon great links - share them easily with your friends.
 
